@@ -131,13 +131,13 @@ export const gct565_data = [
             },
             {
                 day1: {date: "11/23", titles: ["Paper Seminar #6","Augmented hearing, taste, and smell"], type: 1, notes: [], dues: [
-                    {name: "HW#5 due by 11/24 (Tue)", link: "https://klms.kaist.ac.kr/"}
+                    {name: "HW#5 due by 11/27 (Fri)", link: "https://klms.kaist.ac.kr/"}
                 ]},
                 day2: {date: "11/25", titles: ["Project Q&A and Preparation"], type: 1, notes: [], dues: []}
             },
             {
-                day1: {date: "11/30", titles: ["Augmented Humans Storytelling & Design Approaches"], type: 0, notes: [], dues: []},
-                day2: {date: "12/2", titles: ["Project Q&A and Preparation"], type: 1, notes: [], dues: [
+                day1: {date: "11/30", titles: ["No Class (CT Scape)"], type: 2, notes: [], dues: []},
+                day2: {date: "12/2", titles: ["Augmented Humans Storytelling & Design Approaches"], type: 0, notes: [], dues: [
                 ]}
             },
             {
