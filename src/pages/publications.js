@@ -24,7 +24,8 @@ export default function Publications() {
         "Conference / Journal (peer-reviewed)",
         "Poster / Demo / Workshop",
         "Preprint",
-        "Submitted"
+        "Submitted",
+        "Under Review"
     ];
 
     // --- NEW: Calculate Statistics and Filter Data ---
@@ -34,6 +35,7 @@ export default function Publications() {
         let posterDemo = 0;
         let preprint = 0;
         let submitted = 0;
+        let underReview = 0;
 
         const filtered = {};
 
@@ -47,6 +49,7 @@ export default function Publications() {
                 else if (item.category === "Poster / Demo / Workshop") posterDemo++;
                 else if (item.category === "Preprint") preprint++;
                 else if (item.category === "Submitted") submitted++;
+                else if (item.category === "Under Review") underReview++;
             });
 
             // 2. Apply Filters (Category AND Search Query)
@@ -71,7 +74,7 @@ export default function Publications() {
         });
 
         return { 
-            stats: { total, confJournal, posterDemo, preprint, submitted }, 
+            stats: { total, confJournal, posterDemo, preprint, submitted, underReview },
             filteredData: filtered 
         };
     }, [searchQuery, selectedCategory]); 
@@ -119,6 +122,12 @@ export default function Publications() {
                                 <span className="text-muted small">Submitted</span>
                             </div>
                         </div>
+                        <div className="col-6 col-md-2">
+                            <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#f0edf8' }}>
+                                <h2 className="fw-bold mb-1" style={{ color: '#60419c' }}>{stats.underReview}</h2>
+                                <span className="text-muted small">Under Review</span>
+                            </div>
+                        </div>
                     </div>
 
                     {/* Search and Filter Controls */}
@@ -128,6 +137,7 @@ export default function Publications() {
                                 <input 
                                     type="text" 
                                     className="form-control" 
+                                    aria-label="Search by title, author, or venue"
                                     placeholder="Search by title, author, or venue..." 
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
@@ -136,7 +146,8 @@ export default function Publications() {
                             </div>
                             <div className="col-md-4">
                                 <select 
-                                    className="form-select border" 
+                                    className="form-select border"
+                                    aria-label="Publication category"
                                     value={selectedCategory} 
                                     onChange={(e) => setSelectedCategory(e.target.value)}
                                     style={{ padding: '12px 16px', borderRadius: '10px', backgroundColor: '#F5F7FB', border: '1px solid #E6ECF5' }}
@@ -173,8 +184,8 @@ export default function Publications() {
                                 <div className="pub-year-rule"></div>
                             </div>
                             
-                            {filteredData[year].map((item, index) => (
-                                <div key={`${year}-${item.title}-${item.conference}-${item.doi}`} className="row research_item align-items-center mb-3 pub-item">
+                            {filteredData[year].map((item) => (
+                                <div key={`${year}-${item.title}-${item.authors}-${item.conference}-${item.doi}`} className="row research_item align-items-center mb-3 pub-item">
                                     <div className="col-md-4 mb-3 mb-md-0">
                                         <div className="pub-media">
                                             {item.poster && <div className="pub-media-bg" style={{ backgroundImage: `url(${item.poster})` }} />}

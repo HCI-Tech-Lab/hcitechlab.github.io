@@ -34,13 +34,13 @@ export default function Document() {
                 <img 
                   className="d-none d-md-inline-block" 
                   alt="footer-desktop" 
-                  src="CT_New_Logo_White1.png" 
+                  src="/CT_New_Logo_White1.png"
                   style={{ height: '50px', width: "auto"}}
                 />
                 <img 
                   className="d-inline-block d-md-none" 
                   alt="footer-mobile" 
-                  src="Logo_Black.png" 
+                  src="/Logo_Black.png"
                   style={{ height: '50px', width: "auto"}}
                 />
               </div>

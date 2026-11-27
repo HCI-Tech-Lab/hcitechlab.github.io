@@ -6,16 +6,19 @@ export default function InternshipCall({ data }) {
     // Safety check just in case data doesn't load instantly
     if (!data) return <SectionContainer><h2>Loading...</h2></SectionContainer>;
 
+    const canApply = !data.closed && data.formLink !== "#" && data.formLink !== "";
+
     return (
         <SectionContainer>
             <h1 className="card-title">
                 {data.period} Undergraduate Research Internship 
-                {data.formLink !== "#" && data.formLink !== "" && (
+                {canApply && (
                     <Link href={data.formLink} target="_blank" className="ms-2 text-primary text-decoration-none">
                         [Apply Now]
                     </Link>
                 )}
             </h1>
+            {data.closed && <p className="badge text-bg-secondary">Applications Closed</p>}
             <h3>HCI Tech Lab, Graduate School of Culture Technology, KAIST, {data.period}</h3>
             <br />
 
@@ -59,15 +62,19 @@ export default function InternshipCall({ data }) {
 
             <h2>How to Apply</h2>
             <ul style={{marginLeft: "30px"}}>
-                <li className="mb-2">
-                    <h5>Apply through{" "}
-                        {data.formLink !== "#" && data.formLink !== "" ? (
-                            <Link href={data.formLink} target="_blank" className="text-primary text-decoration-none">Google Form</Link>
-                        ) : (
-                            "Google Form"
-                        )}
-                    </h5>
-                </li>
+                {data.closed ? (
+                    <li className="mb-2"><h5>This internship is closed to new applications.</h5></li>
+                ) : (
+                    <li className="mb-2">
+                        <h5>Apply through{" "}
+                            {canApply ? (
+                                <Link href={data.formLink} target="_blank" className="text-primary text-decoration-none">Google Form</Link>
+                            ) : (
+                                "Google Form"
+                            )}
+                        </h5>
+                    </li>
+                )}
                 <li><h5>Application Deadline: <b>{data.deadline}</b></h5></li>
             </ul>
 

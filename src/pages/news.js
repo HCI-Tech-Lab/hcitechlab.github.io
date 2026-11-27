@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import SectionContainer from '@/components/section_container';
 import { news } from '../data/news_data';
 
@@ -15,11 +15,25 @@ const getCategoryColor = (category) => {
 
 export default function News() {
     const [selectedNews, setSelectedNews] = useState(null);
+    const dialogRef = useRef(null);
+    const closeButtonRef = useRef(null);
+    const openerRef = useRef(null);
 
-    // Lock background page scroll while the modal is open
     useEffect(() => {
-        document.body.style.overflow = selectedNews ? 'hidden' : '';
-        return () => { document.body.style.overflow = ''; };
+        if (!selectedNews) return;
+
+        const dialog = dialogRef.current;
+        const opener = openerRef.current;
+        const previousOverflow = document.body.style.overflow;
+        dialog.showModal();
+        closeButtonRef.current.focus();
+        document.body.style.overflow = 'hidden';
+
+        return () => {
+            dialog.close();
+            document.body.style.overflow = previousOverflow;
+            opener?.focus();
+        };
     }, [selectedNews]);
 
     // --- Pagination State ---
@@ -58,11 +72,14 @@ export default function News() {
             {/* News Grid */}
             <div className="news-grid">
                 {currentItems.map((item, index) => (
-                    // Added onClick and cursor: pointer to make the whole card clickable
                     <div 
                         className="news-grid-card" 
                         key={index}
-                        onClick={() => setSelectedNews(item)}
+                        onClick={(event) => {
+                            if (event.target.closest('a')) return;
+                            openerRef.current = event.currentTarget.querySelector('.news-card-title');
+                            setSelectedNews(item);
+                        }}
                         style={{ cursor: 'pointer', transition: 'transform 0.2s ease, box-shadow 0.2s ease' }}
                     >
                         <div className="d-flex gap-2 mb-2 align-items-center">
@@ -73,7 +90,15 @@ export default function News() {
                             {item.status && <span className="tag-badge" style={{ backgroundColor: '#6c757d', color: '#ffffffff' }}>{item.status}</span>}
                         </div>
 
-                        <h5 style={{ fontWeight: 'bold', fontSize: '1rem', marginBottom: '10px', lineHeight: '1.4' }}>{item.title}</h5>
+                        <h5 style={{ fontSize: '1rem', marginBottom: '10px', lineHeight: '1.4' }}>
+                            <button
+                                type="button"
+                                className="news-card-title border-0 bg-transparent p-0 text-start fw-bold"
+                                aria-haspopup="dialog"
+                            >
+                                {item.title}
+                            </button>
+                        </h5>
                         <div style={{ fontSize: '0.85rem', color: '#999', marginBottom: '15px' }}>{item.date}</div>
                         
                         <div style={{ fontSize: '0.8rem', color: '#555', flex: 1, marginBottom: '15px' }}>
@@ -141,23 +166,23 @@ export default function News() {
 
             {/* EXPANDED MODAL POP-UP */}
             {selectedNews && (
-                <div 
-                    className="modal-overlay" 
-                    onClick={() => setSelectedNews(null)}
-                    style={{
-                        position: 'fixed', top: 0, left: 0, width: '100vw', height: '100vh',
-                        backgroundColor: 'rgba(0, 0, 0, 0.7)', // Dark background
-                        backdropFilter: 'blur(4px)', WebkitBackdropFilter: 'blur(4px)',
-                        display: 'flex', justifyContent: 'center', alignItems: 'center',
-                        zIndex: 9999 // Ensure it sits on top of everything including the navbar
+                <dialog
+                    ref={dialogRef}
+                    className="news-dialog"
+                    aria-labelledby="news-dialog-title"
+                    onCancel={(event) => {
+                        event.preventDefault();
+                        setSelectedNews(null);
+                    }}
+                    onClick={(event) => {
+                        if (event.target === event.currentTarget) setSelectedNews(null);
                     }}
                 >
                     <div 
                         className="modal-content" 
-                        onClick={(e) => e.stopPropagation()} // Prevent closing when clicking inside the card
                         style={{
                             backgroundColor: '#fff', borderRadius: '12px',
-                            width: '90%', maxWidth: '700px', // Makes it bigger and centered
+                            width: '100%', maxWidth: 'none', padding: 0,
                             maxHeight: '85vh',
                             overflow: 'hidden', // Clip children so rounded corners stay rounded
                             display: 'flex', flexDirection: 'column',
@@ -166,7 +191,10 @@ export default function News() {
                     >
                         {/* Close 'X' Button (stays fixed while content scrolls) */}
                         <button 
+                            type="button"
+                            ref={closeButtonRef}
                             className="close-btn" 
+                            aria-label="Close news details"
                             onClick={() => setSelectedNews(null)}
                             style={{
                                 position: 'absolute', top: '15px', right: '20px', zIndex: 1,
@@ -185,10 +213,11 @@ export default function News() {
                             <span className="tag-badge" style={{ backgroundColor: getCategoryColor(selectedNews.category || "News"), padding: '4px 10px', color: '#fff', borderRadius: '4px', fontSize: '0.85rem' }}>
                                 {selectedNews.category || "News"}
                             </span>
+                            {selectedNews.status && <span className="tag-badge text-bg-secondary">{selectedNews.status}</span>}
                         </div>
 
                         {/* Modal Content */}
-                        <h2 style={{ fontWeight: 'bold', marginBottom: '10px' }}>{selectedNews.title}</h2>
+                        <h2 id="news-dialog-title" style={{ fontWeight: 'bold', marginBottom: '10px' }}>{selectedNews.title}</h2>
                         <div style={{ fontSize: '0.9rem', color: '#888', marginBottom: '20px' }}>{selectedNews.date}</div>
                         
                         <div style={{ fontSize: '1rem', color: '#333', lineHeight: '1.6', marginBottom: '20px' }}>
@@ -216,7 +245,7 @@ export default function News() {
                         )}
                         </div>
                     </div>
-                </div>
+                </dialog>
             )}
         </SectionContainer>
     );

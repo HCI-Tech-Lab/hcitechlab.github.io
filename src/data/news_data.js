@@ -20,7 +20,7 @@ export const news = [
         icon: "",
         title: "Winter 2027 Undergraduate Research Internship",
         date: "Nov 13 2026",
-        content: <div>We are looking for research interns (including URP) for 2027 Winter. Application deadline is Nov 20th. You can find more information <Link href="/internship/winter-2027" target="_blank">here</Link>.</div>,
+        content: <div>Applications for the Winter 2027 research internship (including URP) closed on November 20, 2026. See the <Link href="/internship/winter-2027" target="_blank">internship details</Link>.</div>,
         images: ["img/news/banners/20261113-research-internship-winter-2027-undergra.webp"],
         category: "Position",      
         status: "Closed",
@@ -1222,7 +1222,7 @@ export const news = [
         icon: "img/icon/paper2.jpg",
         title: "SIGGRAPH 2022 Emerging Technologies",
         date: "Jul 4 2022",
-        content: <>Our SIGGRAPH 2022 Emerging Technologies paper <Link href="https://s2022.siggraph.org/presentation/?id=gensub_329&sess=sess220" target="_blank">Sense of Embodiment Inducement for People With Reduced Lower-body Mobility and Sensations With Partial-visuomotor Stimulation</Link> in collaboration with LAVA Lab & Visual Cognition Lab is highlighted on <Link href="https://blog.siggraph.org/2022/06/researchers-make-sense-of-embodiment-available-to-all.html/" target="_blank">SIGGRAPH Blog</Link>!</>,
+        content: <>Our SIGGRAPH 2022 Emerging Technologies paper <Link href="https://s2022.siggraph.org/program/emerging-technologies/" target="_blank">Sense of Embodiment Inducement for People With Reduced Lower-body Mobility and Sensations With Partial-visuomotor Stimulation</Link> in collaboration with LAVA Lab & Visual Cognition Lab is highlighted on <Link href="https://blog.siggraph.org/2022/06/researchers-make-sense-of-embodiment-available-to-all.html/" target="_blank">SIGGRAPH Blog</Link>!</>,
         images: ["img/news/banners/20220704-siggraph-2022-sense-of-embodiment-induce.webp"]
     },
     {

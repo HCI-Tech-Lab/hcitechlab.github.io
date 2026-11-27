@@ -1,6 +1,7 @@
 export const internshipCalls = {
     "winter-2027": {
         period: "Winter 2027",
+        closed: true,
         formLink: "https://forms.gle/1v1rxqGACoP9mDNj6", 
         documentLink: "https://docs.google.com/document/d/18SQ5dKvn7kR41IIuQ5BsH4aUslLirszoRiR49RGG7kA/edit?usp=sharing",
         projectTitles: [

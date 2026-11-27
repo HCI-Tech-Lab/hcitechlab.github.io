@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 const slides = [
   { src: "carousel_images/C1.jpeg", title: "Graduation Ceremony, KAIST", subtitle: "Feb, 2026" },
   { src: "carousel_images/C01.jpeg", title: "Graduation Ceremony, KAIST", subtitle: "Feb, 2024" },
-  { src: "carousel_images/CHI1.jpg", title: "CHI, Spain", subtitle: "May,2026" },
+  { src: "carousel_images/CHI1.jpg", title: "CHI, Spain", subtitle: "Apr, 2026" },
   { src: "carousel_images/Brain1.jpg", title: "BrainLink, Korea", subtitle: "Aug, 2026" },
   { src: "carousel_images/C2.jpeg", title: "CHI(Japan) & UIST(Korea)", subtitle: "2025" },
   { src: "carousel_images/KCC1.jpg", title: "KCC, Jeju", subtitle: "Jul,2025" },
