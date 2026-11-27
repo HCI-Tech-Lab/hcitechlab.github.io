@@ -136,6 +136,16 @@ const galleries = {
     "img/Lab/2611/asiahaptics/07.webp",
     "img/Lab/2611/asiahaptics/08.webp",
   ],
+  "Nov 2026 (UIST, Detroit)": [
+    "img/Lab/2611/UIST/01.webp",
+    "img/Lab/2611/UIST/02.webp",
+    "img/Lab/2611/UIST/03.webp",
+    "img/Lab/2611/UIST/04.webp",
+    "img/Lab/2611/UIST/05.webp",
+    "img/Lab/2611/UIST/06.jpg",
+    "img/Lab/2611/UIST/07.webp",
+    "img/Lab/2611/UIST/08.webp",
+  ],
   "Oct 2026 (UbiComp, Shanghai)": [
     "img/Lab/2610/UbiComp2026_1.jpg",
     "img/Lab/2610/UbiComp2026_2.jpg",
