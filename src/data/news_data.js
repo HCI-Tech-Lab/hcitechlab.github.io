@@ -3,6 +3,15 @@ import Link from 'next/link';
 export const news = [
     {
         icon: "",
+        title: "AsiaHaptics 2026 Participation",
+        date: "Nov 27 2026",
+        content: (
+            <>Our lab participated in AsiaHaptics 2026 in Songdo, from November 17 to 20. <em>MagGrip</em> received the Outstanding Haptics Innovation Challenge Award, and <em>VibeThrough</em> received the Best Demo award in Perception &amp; Science. See the{" "}<Link href="https://asiahaptics2026.org/presentationAwards" target="_blank" rel="noopener noreferrer">conference award results</Link>.</>
+        ),
+        images: ["img/Lab/2611/asiahaptics/08.webp"],
+    },
+    {
+        icon: "",
         title: "Farewell to Dr. Jinwook Kim",
         date: "Nov 13 2026",
         content: <div>Dr. Jinwook Kim, a postdoctoral researcher in our lab, will join the University of Houston as a Postdoctoral Fellow. We are grateful for his contributions to the HCI Tech Lab and wish him all the best in this next chapter. Congratulations, Jinwook!</div>,

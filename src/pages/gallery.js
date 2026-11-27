@@ -126,6 +126,16 @@ export default function Gallery() {
 }
 
 const galleries = {
+  "Nov 2026 (AsiaHaptics 2026, Songdo)": [
+    "img/Lab/2611/asiahaptics/01.webp",
+    "img/Lab/2611/asiahaptics/02.webp",
+    "img/Lab/2611/asiahaptics/03.webp",
+    "img/Lab/2611/asiahaptics/04.webp",
+    "img/Lab/2611/asiahaptics/05.webp",
+    "img/Lab/2611/asiahaptics/06.webp",
+    "img/Lab/2611/asiahaptics/07.webp",
+    "img/Lab/2611/asiahaptics/08.webp",
+  ],
   "Oct 2026 (UbiComp, Shanghai)": [
     "img/Lab/2610/UbiComp2026_1.jpg",
     "img/Lab/2610/UbiComp2026_2.jpg",
