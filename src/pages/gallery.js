@@ -144,6 +144,13 @@ const galleries = {
     "img/Lab/2611/asiahaptics/15.webp",
     "img/Lab/2611/asiahaptics/16.webp",
   ],
+  "Nov 2026 (Farewell to Dr. Jinwook Kim)": [
+    "img/Lab/2611/farewell-jinwook-kim/01.jpg",
+    "img/Lab/2611/farewell-jinwook-kim/02.jpg",
+    "img/Lab/2611/farewell-jinwook-kim/03.jpg",
+    "img/Lab/2611/farewell-jinwook-kim/04.jpg",
+    "img/Lab/2611/farewell-jinwook-kim/05.jpg",
+  ],
   "Nov 2026 (UIST, Detroit)": [
     "img/Lab/2611/UIST/01.webp",
     "img/Lab/2611/UIST/02.webp",
