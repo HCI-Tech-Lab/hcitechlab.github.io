@@ -1,6 +1,7 @@
 // src/pages/projects.js
 
 import { useState } from 'react';
+import { ChevronRight } from 'lucide-react';
 import ResearchHeader from '@/components/research_header';
 import { projectsData } from '@/data/projects_data';
 
@@ -47,19 +48,40 @@ const ProjectCard = ({ project, number, variant }) => (
     </div>
 );
 
-const ProjectGroup = ({ title, projects, variant }) => {
+const ProjectGroup = ({ title, projects, variant, collapsible = false }) => {
     if (projects.length === 0) return null;
+
+    const titleClass = `project-group-title ${variant === 'Researcher' ? 'is-green' : ''}`;
+    const cards = (
+        <div className="row g-4">
+            {projects.map((project, i) => (
+                <div className="col-12 col-lg-6" key={`${project.title}-${i}`}>
+                    <ProjectCard project={project} number={i + 1} variant={variant} />
+                </div>
+            ))}
+        </div>
+    );
+
+    if (collapsible) {
+        return (
+            <div className="border-top pt-4 mb-5">
+                <details className="project-archive bg-white">
+                    <summary className="project-group-toggle p-4">
+                        <h2 className="d-flex align-items-center justify-content-between gap-3 m-0">
+                            {title} ({projects.length})
+                            <ChevronRight size={20} className="flex-shrink-0" aria-hidden="true" />
+                        </h2>
+                    </summary>
+                    <div className="p-3 p-md-4">{cards}</div>
+                </details>
+            </div>
+        );
+    }
+
     return (
         <section className="mb-5">
-            <h2 className={`project-group-title ${variant === 'Researcher' ? 'is-green' : ''}`}>{title}</h2>
-            {/* 2 per row on desktop (lg+), 1 per row below */}
-            <div className="row g-4">
-                {projects.map((project, i) => (
-                    <div className="col-12 col-lg-6" key={`${project.title}-${i}`}>
-                        <ProjectCard project={project} number={i + 1} variant={variant} />
-                    </div>
-                ))}
-            </div>
+            <h2 className={titleClass}>{title}</h2>
+            {cards}
         </section>
     );
 };
@@ -94,7 +116,7 @@ export default function Projects() {
                 </div>
 
                 <ProjectGroup title="Ongoing projects" projects={ongoing} variant={category} />
-                <ProjectGroup title="Completed projects" projects={completed} variant={category} />
+                <ProjectGroup key={category} title="Completed projects" projects={completed} variant={category} collapsible />
 
                 {inCategory.length === 0 && (
                     <div className="text-center py-5">

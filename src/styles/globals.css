@@ -1674,6 +1674,45 @@ a.section-link:focus,
   border-left-color: #12B76A;
 }
 
+.project-archive {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.project-group-toggle {
+  display: block;
+  cursor: pointer;
+}
+
+.project-group-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.project-group-toggle h2 {
+  font: 700 1rem/25px 'Inter', sans-serif;
+  color: #001f3f;
+}
+
+.project-group-toggle svg {
+  color: var(--bs-secondary);
+}
+
+.project-group-toggle:focus-visible {
+  outline: 2px solid var(--bs-primary);
+  outline-offset: -3px;
+  border-radius: inherit;
+}
+
+.project-archive[open] > summary {
+  background-color: #f1f5f9;
+}
+
+.project-archive[open] > summary svg {
+  color: var(--bs-primary);
+  transform: rotate(90deg);
+}
+
 .project-tile {
   height: 100%;
   display: flex;
