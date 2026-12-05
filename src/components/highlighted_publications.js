@@ -1,5 +1,6 @@
 // Shared "Selected Publication" carousel + "Recent Publication" grid.
 // Used on the homepage and on Research > Highlights.
+import PublicationDoi from "@/components/publication_doi";
 import Link from 'next/link';
 import { useState, useRef, useEffect } from 'react';
 import { research_temp } from '@/data/research_data';
@@ -503,7 +504,7 @@ const carouselItems = allResearch
                                                     />
                                                 <b>AWARD:&nbsp;</b> {item.award}</h6>}
                         {item.website && <Link className="publication-link" href={item.website} target="_blank">Project Website</Link>}
-                        {item.doi && <Link className="publication-link" href={item.doi} target="_blank">DOI</Link>}
+                        <PublicationDoi publication={item} />
                         {item.video && <Link className="publication-link" href={item.video} target="_blank">Video</Link>}
                         {item.pdf && <Link className="publication-link" href={item.pdf} target="_blank">PDF</Link>}
                         {item.media && <Link className="publication-link" href={item.media} target="_blank">MEDIA</Link>}

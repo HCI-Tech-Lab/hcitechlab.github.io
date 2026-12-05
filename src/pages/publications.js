@@ -1,3 +1,4 @@
+import PublicationDoi from "@/components/publication_doi";
 import { useRef, useState, useMemo } from "react";
 import SectionContainer from "@/components/section_container";
 import Link from "next/link";
@@ -232,7 +233,7 @@ export default function Publications() {
                                             
                                         <div className="d-flex flex-wrap gap-2 mt-2" style={{ fontSize: '0.8rem' }}>
                                             {item.website && <Link className="publication-link" href={item.website} target="_blank">Project Website</Link>}
-                                            {item.doi && <Link className="publication-link" href={item.doi} target="_blank">DOI</Link>}
+                                            <PublicationDoi publication={item} />
                                             {item.video && <Link className="publication-link" href={item.video} target="_blank">VIDEO</Link>}
                                             {item.pdf && <Link className="publication-link" href={item.pdf} target="_blank">PDF</Link>}
                                             {item.presentation && <Link className="publication-link" href={item.presentation} target="_blank">PRESENTATION</Link>}
