@@ -108,7 +108,7 @@ export default function Publications() {
                         <div className="col-6 col-md-3">
                             <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#e6f4ea' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#137333' }}>{stats.posterDemo}</h2>
-                                <span className="text-muted small">Poster & Demo</span>
+                                <span className="text-muted small">Poster & Demo & Workshop</span>
                             </div>
                         </div>
                         <div className="col-6 col-md-2">
