@@ -1,6 +1,12 @@
 {
   "_readme": "banner path (under public/) -> official logo keys. Logo files live in scripts/news-logos/<key>.(svg|png|jpg|webp).",
   "banners": {
+    "img/news/banners/20261205-sensys2027.webp": {
+      "logos": [
+        "sensys2027"
+      ],
+      "news": "A paper conditionally accepted to SenSys 2027 (Dec 5 2026)"
+    },
     "img/news/banners/20260926-neurips.webp": {
       "logos": [
         "neurips"

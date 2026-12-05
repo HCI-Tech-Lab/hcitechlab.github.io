@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="215" viewBox="0 0 1030 215" role="img" aria-labelledby="title">
+  <title id="title">SenSys 2027</title>
+  <desc>Conference series icon from https://sensys.acm.org/sensys-site-assets/favicon.svg with the event name from https://sensys.acm.org/2027/.</desc>
+  <svg x="0" y="0" width="215" height="215" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SenSys">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b2b52" />
+      <stop offset="1" stop-color="#061326" />
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47 19) rotate(90) scale(15)">
+      <stop stop-color="#f0c96a" stop-opacity="0.72" />
+      <stop offset="1" stop-color="#f0c96a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)" />
+  <path d="M16 41.5c3.6 4.6 9.4 6.7 16.1 6.7 8 0 13.4-3.6 13.4-9.3 0-6-4.9-7.8-13.3-9.7-6.5-1.5-9.4-2.6-9.4-5.5 0-2.7 2.8-4.6 7.4-4.6 4.4 0 8.4 1.5 11.4 4.7" fill="none" stroke="#eef6ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M46.5 18.5 52 24M46.5 18.5 38 15.5M46.5 18.5 45 28" fill="none" stroke="#8ec5ff" stroke-width="2.2" stroke-linecap="round" opacity="0.86" />
+  <circle cx="47" cy="19" r="16" fill="url(#nodeGlow)" />
+  <circle cx="47" cy="19" r="5.8" fill="#f0c96a" stroke="#fff0b8" stroke-width="2" />
+  <circle cx="52" cy="24" r="2.4" fill="#8ec5ff" />
+  <circle cx="38" cy="15.5" r="2.2" fill="#7fd4c1" />
+  <circle cx="45" cy="28" r="2.2" fill="#8ec5ff" />
+</svg>
+  <g fill="#0b2b52" font-family="Roboto, Arial, sans-serif" font-weight="bold">
+    <text x="258" y="150" font-size="145">SenSys<tspan dy="25" dx="12" font-size="82">2027</tspan></text>
+  </g>
+</svg>
