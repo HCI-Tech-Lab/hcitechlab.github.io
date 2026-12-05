@@ -13,6 +13,10 @@ const shortVenue = (v = '') => {
   const m = v.match(/\(([^)]+)\)\s*$/);
   return m ? m[1] : v;
 };
+const venueLabel = ({ status, conference }, compact = false) => {
+  if (status) return [status, conference].filter(Boolean).join(' ');
+  return compact ? shortVenue(conference || '') : conference;
+};
 
 // m:ss for the timeline tooltip
 const fmtTime = (t) => {
@@ -326,7 +330,7 @@ const SelectedCarousel = ({ items }) => {
         </div>
 
         <div className={`hl-overlay ${showInfo || paused || scrubbing ? '' : 'is-hidden'}`}>
-          <span className="hl-venue">{activeItem.conference || 'Publication'}</span>
+          <span className="hl-venue">{venueLabel(activeItem) || 'Publication'}</span>
           <h4 className="hl-title">{activeItem.title}</h4>
           <p className="hl-authors">{activeItem.authors}</p>
         </div>
@@ -402,7 +406,7 @@ const SelectedCarousel = ({ items }) => {
               {idx === activeIndex && <span className="hl-thumb-progress" style={{ width: `${progress}%` }} />}
             </div>
             <span className="hl-item-title">{shortTitle(item.title)}</span>
-            <span className="hl-item-venue">{shortVenue(item.conference || '')}</span>
+            <span className="hl-item-venue">{venueLabel(item, true)}</span>
           </button>
         ))}
       </div>
@@ -491,7 +495,7 @@ const carouselItems = allResearch
                       </h6>
                       
                       <div style={{ fontSize: '0.75rem', color: '#666', marginBottom: '5px' }}>
-                         {item.conference}
+                         {venueLabel(item)}
                       </div>
 
                       {/* Compact Links */}
