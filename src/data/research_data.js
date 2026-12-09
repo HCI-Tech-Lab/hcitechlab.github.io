@@ -9,7 +9,7 @@ export const research_temp = {
             conference: "ACM/IEEE SenSys 2027",
             conferenceLink: "https://sensys.acm.org/2027/",
             award: "",
-            website: "",
+            website: "https://ultrahapsense.hcitech.org/",
             doi: "https://doi.org/10.1145/3862575.3862822",
             doiPending: true,
             video: "",
