@@ -22,6 +22,25 @@ export const research_temp = {
     ],
     "2026":[
         {
+            poster: "research/2026/Preprints/grand-challenges-ar-ai-teaser.webp",
+            demo: "",
+            title: "Grand Challenges in AR and AI Research",
+            authors: "Ryo Suzuki*, David Lindlbauer, Misha Sra, Mar Gonzalez-Franco, Hyunsung Cho, Doug Bowman, Parastoo Abtahi, Mark Billinghurst, Arthur Caetano, Yi Fei Cheng, Sun Joo (Grace) Ahn, Steven Feiner, Eric J Gonzalez, Jens Grubert, Jan Gugenheimer, Seongkook Heo, Teresa Hirzle, Takeo Igarashi, Per Ola Kristensson, Tobias Langlotz, Jaeyeon Lee, Can Liu, Nels Numan, Ken Pfeuffer, Qi Sun, Anthony Tang, Anusha Withana, Sang Ho Yoon, Chen Zhu-Tian, Stefanie Zollmann",
+            status: "",
+            conference: "Preprints.org",
+            conferenceLink: "https://www.preprints.org/manuscript/202612.1076",
+            award: "",
+            website: "",
+            doi: "https://doi.org/10.20944/preprints202612.1076.v1",
+            doiPending: true,
+            video: "",
+            pdf: "/research/2026/Preprints/preprints202612.1076.v1.pdf",
+            presentation: "",
+            media: "",
+            highlight: false,
+            category: "Preprint"
+        },
+        {
             poster: "research/2026/NeurIPS/hapact.png",
             demo: "",
             title: "HAPACT: A Benchmark For Human-Centric Physical Impact Localization in Movies",
