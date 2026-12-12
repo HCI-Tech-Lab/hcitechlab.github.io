@@ -230,7 +230,7 @@ export const research_temp = {
             conference: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT, UbiComp/ISWC 2026)",
             conferenceLink: "https://www.ubicomp.org/ubicomp-iswc-2026/",
             award: "",
-            website: "",
+            website: "http://curvedtouch.hcitech.org/",
             doi: "https://doi.org/10.1145/3810236",
             video: "https://youtu.be/gH4YKSG_dxE",
             pdf: "",
