@@ -4,6 +4,40 @@ import SectionContainer from "@/components/section_container";
 import Link from "next/link";
 import { research_temp } from "@/data/research_data";
 
+const submissions = "Submitted / Under Review";
+const isSubmission = value => value === "Submitted" || value === "Under Review";
+const categories = [
+    "All",
+    "Conference / Journal (peer-reviewed)",
+    "Poster / Demo / Workshop",
+    "Preprint",
+    submissions
+];
+
+// Group submissions for browsing while retaining each paper's individual badge.
+function filterCategory({ category }) {
+    return isSubmission(category) ? submissions : category;
+}
+
+function PublicationVenue({ publication }) {
+    const { category, status, conference, conferenceLink } = publication;
+    // A submission without a venue already has its stage in the badge.
+    if (!conference && (!status || (isSubmission(category) && isSubmission(status)))) return null;
+
+    return (
+        <h6 className="mb-3" style={{ fontSize: "0.8rem" }}>
+            {status}
+            {conferenceLink ? (
+                <Link className="link-success text-decoration-none fw-bold" href={conferenceLink} target="_blank">
+                    {" "}{conference}
+                </Link>
+            ) : (
+                <span className="text-success fw-bold">{" "}{conference}</span>
+            )}
+        </h6>
+    );
+}
+
 export default function Publications() {
     const yearRefs = useRef({});
     
@@ -19,24 +53,13 @@ export default function Publications() {
       }
     };
 
-    // Filter options
-    const categories = [
-        "All",
-        "Conference / Journal (peer-reviewed)",
-        "Poster / Demo / Workshop",
-        "Preprint",
-        "Submitted",
-        "Under Review"
-    ];
-
-    // --- NEW: Calculate Statistics and Filter Data ---
+    // Calculate statistics and filter data
     const { stats, filteredData } = useMemo(() => {
         let total = 0;
         let confJournal = 0;
         let posterDemo = 0;
         let preprint = 0;
         let submitted = 0;
-        let underReview = 0;
 
         const filtered = {};
 
@@ -49,15 +72,14 @@ export default function Publications() {
                 if (item.category === "Conference / Journal (peer-reviewed)") confJournal++;
                 else if (item.category === "Poster / Demo / Workshop") posterDemo++;
                 else if (item.category === "Preprint") preprint++;
-                else if (item.category === "Submitted") submitted++;
-                else if (item.category === "Under Review") underReview++;
+                else if (filterCategory(item) === submissions) submitted++;
             });
 
             // 2. Apply Filters (Category AND Search Query)
             const query = searchQuery.toLowerCase();
             const filteredYearData = yearData.filter(item => {
                 // Check Category
-                const matchesCategory = selectedCategory === "All" || item.category === selectedCategory;
+                const matchesCategory = selectedCategory === "All" || filterCategory(item) === selectedCategory;
                 
                 // Check Search Query (Title, Authors, or Conference)
                 const matchesSearch = 
@@ -75,7 +97,7 @@ export default function Publications() {
         });
 
         return { 
-            stats: { total, confJournal, posterDemo, preprint, submitted, underReview },
+            stats: { total, confJournal, posterDemo, preprint, submitted },
             filteredData: filtered 
         };
     }, [searchQuery, selectedCategory]); 
@@ -93,13 +115,13 @@ export default function Publications() {
                     
                     {/* Summary Cards Row */}
                     <div className="row g-3 justify-content-center mb-5">
-                        <div className="col-6 col-md-2">
+                        <div className="col-12 col-md-2">
                             <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#e5efff' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#006eff' }}>{stats.total}</h2>
                                 <span className="text-muted small">Total Papers</span>
                             </div>
                         </div>
-                        <div className="col-6 col-md-3">
+                        <div className="col-6 col-md">
                             <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#f3e8fd' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#9334e6' }}>{stats.confJournal}</h2>
                                 <span className="text-muted small">Conference & Journal</span>
@@ -117,24 +139,18 @@ export default function Publications() {
                                 <span className="text-muted small">Preprint</span>
                             </div>
                         </div>
-                        <div className="col-6 col-md-2">
-                            <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#e0f2f1' }}>
+                        <div className="col-6 col-md">
+                            <div className="card border-0 text-center py-4 px-2 h-100 stat-card" style={{ backgroundColor: '#e0f2f1' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#00796b' }}>{stats.submitted}</h2>
-                                <span className="text-muted small">Submitted</span>
-                            </div>
-                        </div>
-                        <div className="col-6 col-md-2">
-                            <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#f0edf8' }}>
-                                <h2 className="fw-bold mb-1" style={{ color: '#60419c' }}>{stats.underReview}</h2>
-                                <span className="text-muted small">Under Review</span>
+                                <span className="text-muted small" style={{ textWrap: "balance" }}>{submissions}</span>
                             </div>
                         </div>
                     </div>
 
                     {/* Search and Filter Controls */}
-                    <div className="card border-0 p-3 mb-4" style={{ borderRadius: '14px', border: '1px solid #E6ECF5', boxShadow: '0 1px 2px rgba(16, 24, 40, 0.04)' }}>
+                    <div className="card border-0 p-2 p-sm-3 mb-4" style={{ borderRadius: '14px', border: '1px solid #E6ECF5', boxShadow: '0 1px 2px rgba(16, 24, 40, 0.04)' }}>
                         <div className="row g-3">
-                            <div className="col-md-8">
+                            <div className="col-md-6 col-lg-7 col-xl-8">
                                 <input 
                                     type="text" 
                                     className="form-control" 
@@ -145,13 +161,13 @@ export default function Publications() {
                                     style={{ padding: '12px 16px', borderRadius: '10px', border: '1px solid #E6ECF5' }}
                                 />
                             </div>
-                            <div className="col-md-4">
+                            <div className="col-md-6 col-lg-5 col-xl-4">
                                 <select 
                                     className="form-select border"
                                     aria-label="Publication category"
                                     value={selectedCategory} 
                                     onChange={(e) => setSelectedCategory(e.target.value)}
-                                    style={{ padding: '12px 16px', borderRadius: '10px', backgroundColor: '#F5F7FB', border: '1px solid #E6ECF5' }}
+                                    style={{ padding: '12px 32px 12px 12px', borderRadius: '10px', backgroundColor: '#F5F7FB', border: '1px solid #E6ECF5' }}
                                 >
                                     {categories.map((cat) => (
                                         <option key={cat} value={cat}>{cat}</option>
@@ -190,17 +206,11 @@ export default function Publications() {
                                     <div className="col-md-4 mb-3 mb-md-0">
                                         <div className="pub-media">
                                             {item.poster && <div className="pub-media-bg" style={{ backgroundImage: `url(${item.poster})` }} />}
-                                            {/* Keyed by its own media so a filter change mounts a fresh
-                                                video instead of reusing another paper's player */}
-                                            <video
-                                                key={item.demo || item.poster || item.title}
-                                                src={item.demo || undefined}
-                                                poster={item.poster}
-                                                autoPlay
-                                                loop
-                                                muted
-                                                playsInline
-                                            />
+                                            {item.demo ? (
+                                                <video key={item.demo} src={item.demo} poster={item.poster} autoPlay loop muted playsInline />
+                                            ) : (
+                                                <img src={item.poster} alt="" />
+                                            )}
                                         </div>
                                     </div>
                                     <div className="col-md-8">
@@ -211,17 +221,7 @@ export default function Publications() {
                                         
                                         <h4 className="mb-2"><b>{item.title}</b></h4>
                                         <h6 className="mb-1 text-muted" style={{ fontSize: "0.8rem" }}><b>AUTHORS:</b> {item.authors}</h6>
-                                        <h6 className="mb-3" style={{ fontSize: "0.8rem" }}>
-                                            {item.status}
-                                            {item.conferenceLink && (
-                                                <Link className="link-success text-decoration-none fw-bold" href={item.conferenceLink} target="_blank">
-                                                    {" "}{item.conference}
-                                                </Link>
-                                            )}
-                                            {!item.conferenceLink && item.conference && (
-                                                 <span className="text-success fw-bold">{" "}{item.conference}</span>
-                                            )}
-                                        </h6>
+                                        <PublicationVenue publication={item} />
                                         
                                         {item.award &&  <h6 className="d-flex align-items-center mb-3" style={{ color: "#b08d00" }}>
                                             <img

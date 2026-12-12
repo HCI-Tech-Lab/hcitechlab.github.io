@@ -350,7 +350,7 @@ export const research_temp = {
             category: "Conference / Journal (peer-reviewed)"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "research/2026/arXiv/make-it-simple-make-it-dance.webp",
             demo: "",
             title: "Make it Simple, Make it Dance: Dance Motion Simplification to Support Novices' Dance Learning",
             authors: "Hyunyoung Han, Murad Eynizada, Son Xuan Nghiem, Sang Ho Yoon",
@@ -368,7 +368,7 @@ export const research_temp = {
             category: "Under Review"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "Gaze+Hand Interaction",
             authors: "Jinwook Kim et.al",
@@ -386,7 +386,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "Gaze+Hand Interaction",
             authors: "Dohui et.al",
@@ -404,7 +404,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "Microgestures",
             authors: "Fangqing Li et.al",
@@ -422,7 +422,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "Sensor Toolkit",
             authors: "Hyungwook Yi et.al",
@@ -440,7 +440,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "Authoring",
             authors: "Youjin Sung et.al",
@@ -458,7 +458,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "Accessibile Control",
             authors: "Donghee Hyun et.al",
@@ -476,7 +476,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/submitted.webp",
             demo: "",
             title: "AI-based Gaze+Hand Interaction",
             authors: "Jinwook Kim et.al",
@@ -494,7 +494,7 @@ export const research_temp = {
             category: "Submitted"
         },
         {
-            poster: "img/icon/Under_Review.png",
+            poster: "img/icon/under-review.webp",
             demo: "",
             title: "sEMG Gesture Recognition",
             authors: "Hanseok Jeong et.al",
