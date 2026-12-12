@@ -1,32 +1,25 @@
-// src/components/GoogleAnalytics.js
 import { useEffect } from "react";
 
-const GoogleAnalytics = ({ trackingId }) => {
+export default function GoogleAnalytics({ trackingId }) {
   useEffect(() => {
-    // Avoid duplicate script
-    if (window.gtag || document.getElementById("ga-script")) return;
+    if (!["hcitech.org", "www.hcitech.org"].includes(window.location.hostname)) return;
+    if (!trackingId || document.getElementById("ga-script")) return;
 
-    // Load the GA script
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag("js", new Date());
+    // GA4 Enhanced Measurement tracks history changes. Read document.title
+    // on each view instead of pinning the first page's title to the session.
+    window.gtag("config", trackingId);
+
     const script = document.createElement("script");
     script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=G-L11CDKTS4E`;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${trackingId}`;
     script.id = "ga-script";
     document.head.appendChild(script);
-
-    // Initialize GA after script loads
-    script.onload = () => {
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        window.dataLayer.push(arguments);
-      }
-      window.gtag = gtag;
-
-      gtag("js", new Date());
-      gtag("config", trackingId);
-    };
   }, [trackingId]);
 
   return null;
-};
-
-export default GoogleAnalytics;
+}
