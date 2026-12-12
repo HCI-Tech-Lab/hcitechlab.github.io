@@ -471,7 +471,7 @@ export const news = [
         icon: "",
         title: "Winter 2026 Undergraduate Research Internship",
         date: "Nov 7 2025",
-        content: <div>We are looking for research interns (including URP) for 2025 Winter. Application deadline is Nov 18th. You can find more information <Link href="/recruiting_under" target="_blank">here</Link>.</div>,
+        content: <div>We are looking for research interns (including URP) for 2025 Winter. Application deadline is Nov 18th.</div>,
         images: ["img/news/banners/20251107-research-internship-winter-2026-undergra.webp"],
         category: "Position",      
         status: "Closed",       
@@ -831,7 +831,7 @@ export const news = [
         icon: "img/icon/speaker.png",
         title: "Winter 2025 Undergraduate Research Internship",
         date: "Nov 12 2024",
-        content: <div>We are looking for research interns (including 1 URP) for 2024 Winter. <Link href="/recruiting_under">Application</Link> deadline is Nov 24th.</div>,
+        content: <div>We are looking for research interns (including 1 URP) for 2024 Winter. Application deadline is Nov 24th.</div>,
         images: ["img/news/banners/20241112-research-internship-winter-2025-undergra.webp"]
     },
     {
@@ -978,7 +978,7 @@ export const news = [
         icon: "img/icon/speaker.png",
         title: "Winter 2024 Undergraduate Research Internship",
         date: "Nov 17 2023",
-        content: <div>We are looking for research interns (including 1 URP) for 2024 Winter. <Link href="https://hcitech.org/recruiting/recruiting_under_2024.html" target="_blank">Application</Link> deadline is Nov 24th.</div>,
+        content: <div>We are looking for research interns (including 1 URP) for 2024 Winter. Application deadline is Nov 24th.</div>,
         images: ["img/news/banners/20231117-research-internship-winter-2024-undergra.webp"]
     },
     {
@@ -1076,7 +1076,7 @@ export const news = [
         icon: "img/icon/speaker.png",
         title: "Recruiting Graduate Students",
         date: "Jun 14 2023",
-        content: <div>We have positions for M.S. & Ph.D for Spring 2024 (Graduate School of Culture Technology & Metaverse Program). Please check <Link href="recruiting/recruiting_graduate.html" target="_blank">Open Positions</Link>.</div>,
+        content: <div>We have positions for M.S. & Ph.D for Spring 2024 (Graduate School of Culture Technology & Metaverse Program). Please check <Link href="/recruiting_graduate" target="_blank">Open Positions</Link>.</div>,
         images: ["img/news/banners/20230614-graduate-openings-m-s-ph-d-positions-for.webp"]
     },
     {
@@ -1209,7 +1209,7 @@ export const news = [
         icon: "img/icon/speaker.png",
         title: "Recruiting Graduate Students",
         date: "Sep 15 2022",
-        content: <div>We have positions for M.S. & Ph.D for Spring 2023. Please check <Link href="recruiting_graduate.html" target="_blank">Open Positions</Link> & <Link href="https://meta.kaist.ac.kr" target="_blank">KAIST Metaverse program</Link>.</div>,
+        content: <div>We have positions for M.S. & Ph.D for Spring 2023. Please check <Link href="/recruiting_graduate" target="_blank">Open Positions</Link> & <Link href="https://meta.kaist.ac.kr" target="_blank">KAIST Metaverse program</Link>.</div>,
         images: ["img/news/banners/20220915-graduate-openings-m-s-ph-d-positions-for.webp"]
     },
     {
@@ -1223,7 +1223,7 @@ export const news = [
         icon: "img/icon/paper2.jpg",
         title: "ISMAR 2022 Posters",
         date: "Aug 22 2022",
-        content: <div>Three poster papers from <Link href="https://hcitech.org/course/CTP445_Spring2022.html" target="_blank">CTP445</Link> class will be presented at <Link href="https://ismar2022.org/" target="_blank">ISMAR2022</Link>.</div>,
+        content: <div>Three poster papers from <Link href="/ctp445/ctp445%20spring%202022" target="_blank">CTP445</Link> class will be presented at <Link href="https://ismar2022.org/" target="_blank">ISMAR2022</Link>.</div>,
         images: ["img/news/banners/20220822-ismar-2022-three-posters-from-the-ctp445.webp"]
     },
     {
