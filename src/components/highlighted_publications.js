@@ -484,7 +484,7 @@ const carouselItems = allResearch
                         loop
                         poster={item.poster}
                       >
-                        <source type="video/mp4" src={item.demo || item.video} />
+                        {item.demo && <source type="video/mp4" src={item.demo} />}
                       </video>
                     </div>
 
