@@ -10,7 +10,7 @@ const nextConfig = {
   output: 'export'
 };
 
-export default async function config(phase) {
-  if (phase === "phase-production-build") await writeSitemap();
-  return nextConfig;
-}
+// Keep the config object visible to GitHub Pages during its setup step.
+if (isProd) await writeSitemap();
+
+export default nextConfig;
