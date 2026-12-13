@@ -8,7 +8,7 @@ export const news = [
         content: (
             <>
                 Our paper{" "}
-                <strong><Link href="/research/2027/SenSys/UltraHapSense.pdf" target="_blank" rel="noopener noreferrer">UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array</Link></strong>,
+                <strong><Link href="https://ultrahapsense.hcitech.org/" target="_blank" rel="noopener noreferrer">UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array</Link></strong>,
                 led by Changhyeon Park, has been conditionally accepted to{" "}
                 <Link href="https://sensys.acm.org/2027/" target="_blank" rel="noopener noreferrer">ACM/IEEE SenSys 2027</Link>.
             </>
