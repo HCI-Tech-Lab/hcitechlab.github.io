@@ -1,4 +1,5 @@
 import Head from "next/head";
+import { playerUrl, videoPath } from "@/data/video_catalog.mjs";
 
 const base = "https://hcitech.org";
 const pages = {
@@ -31,7 +32,11 @@ export default function SiteHead({ router, data }) {
   let entry = pages[route];
   let path = route;
   const course = data.course_info;
-  if (course) {
+  const video = route === "/videos/[slug]" && data.video;
+  if (video) {
+    path = videoPath(video);
+    entry = [video.shortTitle + " – " + video.question, video.description];
+  } else if (course) {
     entry = [course.code + " – " + course.title, "Course schedule, readings and materials for " + course.title + " (" + course.code + ") at KAIST."];
     path = route.replace("[code]", encodeURIComponent(course.code.toLowerCase()));
   } else if (route === "/internship/[slug]" && data.data?.period) {
@@ -47,12 +52,23 @@ export default function SiteHead({ router, data }) {
   const title = entry[0] + (path === "/" ? "" : " | HCI Tech Lab at KAIST");
   const description = entry[1];
   const url = base + path;
-  const image = base + "/Logo_White.png";
+  const image = video ? video.thumbnailUrl : base + "/Logo_White.png";
+  const videoId = url + "#video";
   const json = {
     "@context": "https://schema.org",
     "@graph": [
       ...(path === "/" ? [lab, { "@type": "WebSite", "@id": base + "/#website", url, name: "HCI Tech Lab", publisher: { "@id": lab["@id"] } }] : []),
-      { "@type": "WebPage", name: title, url, description, isPartOf: { "@id": base + "/#website" }, publisher: { "@id": lab["@id"] } }
+      {
+        "@type": "WebPage", name: title, url, description, isPartOf: { "@id": base + "/#website" },
+        publisher: { "@id": lab["@id"] },
+        ...(video && { mainEntity: { "@id": videoId } }),
+      },
+      ...(video ? [lab, {
+        "@type": "VideoObject", "@id": videoId, name: video.title, url, description,
+        thumbnailUrl: video.thumbnailUrl, uploadDate: video.uploadDate,
+        duration: "PT" + video.seconds + "S", embedUrl: playerUrl(video),
+        publisher: { "@id": lab["@id"] },
+      }] : []),
     ],
   };
   return (
@@ -60,13 +76,16 @@ export default function SiteHead({ router, data }) {
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
-      <meta property="og:type" content="website" />
+      <meta property="og:type" content={video ? "video.other" : "website"} />
+      {video && <meta property="og:video" content={playerUrl(video)} />}
+      {video && <meta property="og:video:type" content="text/html" />}
+      {video && <meta property="og:image:alt" content={video.title} />}
       <meta property="og:site_name" content="HCI Tech Lab" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:image" content={image} />
-      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:card" content={video ? "summary_large_image" : "summary"} />
       <script type="application/ld+json" key="site-identity" dangerouslySetInnerHTML={{ __html: JSON.stringify(json).replace(/</g, "\\u003c") }} />
     </Head>
   );

@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://hcitech.org/videos/gazetune</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DxtiiXxULf8/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>GazeTune: Facilitating Precise Gaze-Driven Interactions with Cascaded Touch Input (UIST'26)</video:title>
+      <video:description>GazeTune uses your gaze to place the cursor near a word. Slide your finger on a touch surface to fine-tune the selection, even while walking.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/DxtiiXxULf8</video:player_loc>
+      <video:duration>297</video:duration>
+      <video:publication_date>2026-09-01T03:06:04-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/dobi</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/n3Bup454n5s/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>DOBI: Dynamic Opportunistic Body Input via Spare Joint Recruitment for Hands-Free XR (UIST'26)</video:title>
+      <video:description>DOBI lets you use a joint you can still move freely. Watch someone use an elbow to scrub through a video in XR while holding a box with both hands.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/n3Bup454n5s</video:player_loc>
+      <video:duration>178</video:duration>
+      <video:publication_date>2026-09-01T03:10:00-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/uniscale</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pJ6CNrm1zzk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>UniScale: Unimanual Gesture Mapping Strategies for Gaze+Pinch-based Scaling (TVCG/ISMAR'26)</video:title>
+      <video:description>UniScale compares six ways to resize an object in XR using gaze and a pinch. One method changes its size as you move your hand toward or away from you.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pJ6CNrm1zzk</video:player_loc>
+      <video:duration>191</video:duration>
+      <video:publication_date>2026-08-12T07:38:30-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/rehabgen</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RjfNHOE8LFI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>RehabGen: Generative Vision-Language Model for Everyday Rehabilitation Exercises (IMWUT/UbiComp'26)</video:title>
+      <video:description>RehabGen combines a first-person photo with expert feedback to suggest personalized exercises using everyday objects such as a towel or water bottle.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/RjfNHOE8LFI</video:player_loc>
+      <video:duration>284</video:duration>
+      <video:publication_date>2026-06-17T04:29:29-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/curvedtouch</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gH4YKSG_dxE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>CurvedTouch: Effects of Surface Curvature and Cursor Mapping on XR Touch Input (IMWUT/UbiComp'26)</video:title>
+      <video:description>CurvedTouch compares tapping, dragging and tracing on surfaces with different curvatures. The study also varies how finger movements steer the cursor.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/gH4YKSG_dxE</video:player_loc>
+      <video:duration>232</video:duration>
+      <video:publication_date>2026-06-17T04:24:44-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/vibgrasp</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Wez2NFUH3SM/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>VibGrasp: Multimodal Haptic Rendering Exo-Glove for 3D Shape Perception (ToH)</video:title>
+      <video:description>The VibGrasp glove combines resistance with carefully timed vibrations along the fingers to convey the contours of a 3D object in VR.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Wez2NFUH3SM</video:player_loc>
+      <video:duration>224</video:duration>
+      <video:publication_date>2026-04-23T02:01:27-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/align-to-scale</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/eR1eGxs2cYA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Align-to-Scale: Unimanual 3D Object Manipulation with Gaze-Hand-Object Alignment in XR (ETRA'26)</video:title>
+      <video:description>Align-to-Scale lets you change modes with one hand. Line up your gaze, hand and the virtual object to switch from moving it to adjusting its size.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/eR1eGxs2cYA</video:player_loc>
+      <video:duration>229</video:duration>
+      <video:publication_date>2026-04-09T23:30:21-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/hoicraft</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-QvYgTRsOgI/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>HOICraft: In-Situ VLM-based Authoring Tool for Hand-Object Interaction Design in VR (CHI'26)</video:title>
+      <video:description>HOICraft uses a vision-language model to suggest gestures for each part of a 3D object. A designer can try pressing the lever or turning the dial and refine each gesture in VR.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/-QvYgTRsOgI</video:player_loc>
+      <video:duration>276</video:duration>
+      <video:publication_date>2026-04-09T23:24:33-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/finger-tendon-vibration</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/v2W-RMr8XpU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Finger Tendon Vibration: Finger Movement Illusions for Immersive Virtual Object Interaction (CHI'26)</video:title>
+      <video:description>Brief vibrations applied to a finger tendon can create the illusion of movement. The team tested the effect in six virtual reality scenarios.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/v2W-RMr8XpU</video:player_loc>
+      <video:duration>300</video:duration>
+      <video:publication_date>2026-04-09T23:27:11-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/aquahaptics</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Wb6hJrp4kCM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>AquaHaptics: Hand-based Multimodal Haptic Interactions for Underwater Experience (TVCG)</video:title>
+      <video:description>AquaHaptics adjusts pressure and force as you move or turn your hand, recreating the resistance you feel when you reach through water.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Wb6hJrp4kCM</video:player_loc>
+      <video:duration>300</video:duration>
+      <video:publication_date>2026-01-22T06:47:25-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/moving-press</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_APRIPN81SE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Moving-Press: Pressure-based Moving Phantom Sensation for VR Hand Interaction (IMWUT/UbiComp'26)</video:title>
+      <video:description>Moving-Press varies pressure at two points on the hand. The resulting touch feels as though it travels between those points as the ball rolls.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_APRIPN81SE</video:player_loc>
+      <video:duration>212</video:duration>
+      <video:publication_date>2025-12-07T15:00:51-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/invisibow</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Qe2BZs2PvRs/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>InvisiBow: Finger-Held Device for Bimanual Haptic Illusions during Virtual Archery (ISWC'25)</video:title>
+      <video:description>InvisiBow pairs vibration at a finger tendon in one hand with a sensation of directional force in the other to create a two-handed VR experience.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Qe2BZs2PvRs</video:player_loc>
+      <video:duration>81</video:duration>
+      <video:publication_date>2025-08-06T19:24:05-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/hand-outlines</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MQqkyipcdwo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Visuo-Tactile Feedback for Modulating Affective Roughness Perception (TVCG/ISMAR'25)</video:title>
+      <video:description>With the same fingertip vibration, study participants reported a rougher sensation when the outline of their virtual hand had sharper edges.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/MQqkyipcdwo</video:player_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2025-10-07T07:48:43-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/neck-goes-vrrr</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9YlIayHdWnA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Neck Goes VRrr: Reducing Rotation-Induced VR Sickness through Neck Muscle Vibrations (TVCG/ISMAR'25)</video:title>
+      <video:description>Neck Goes VRrr uses vibration to simulate the sensation of turning. In the study, participants reported less VR sickness during virtual turns.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/9YlIayHdWnA</video:player_loc>
+      <video:duration>207</video:duration>
+      <video:publication_date>2025-02-02T22:22:43-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/ultraboard</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Eg1SEhGQBVg/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>UltraBoard: Always-available Wearable Ultrasonic Mid-air Haptic Interface (IMWUT/UbiComp'25)</video:title>
+      <video:description>UltraBoard directs ultrasound at the hand as you type on a virtual keyboard. The wearable device can also signal a typo through touch.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Eg1SEhGQBVg</video:player_loc>
+      <video:duration>181</video:duration>
+      <video:publication_date>2025-06-19T22:13:22-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/t2iray</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ElJlcJbkJPY/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>T2IRay: Design of Thumb-to-Index based Indirect Pointing for AR/VR Input (CHI'25)</video:title>
+      <video:description>T2IRay combines the direction your head faces with the motion of your thumb sliding along your index finger to aim a pointer in AR and VR.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ElJlcJbkJPY</video:player_loc>
+      <video:duration>288</video:duration>
+      <video:publication_date>2025-03-02T23:43:57-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/choreocraft</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Ms1fwiSBjjw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>ChoreoCraft: In-situ Crafting of Choreography in VR through Creativity Support Tool (CHI'25)</video:title>
+      <video:description>ChoreoCraft lets a choreographer replay a sequence on an avatar, explore suggestions for the next move and decide how to connect the steps.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Ms1fwiSBjjw</video:player_loc>
+      <video:duration>248</video:duration>
+      <video:publication_date>2025-03-02T23:09:55-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/hapticgen</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Fja8FzP7ptM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>HapticGen: Generative Text-to-Vibration Model for Streamlining Haptic Design (CHI'25)</video:title>
+      <video:description>Describe the moment two fencers’ blades meet. HapticGen creates several vibration patterns that a designer can feel and compare on a handheld controller.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Fja8FzP7ptM</video:player_loc>
+      <video:duration>305</video:duration>
+      <video:publication_date>2025-03-16T22:33:04-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/pimforce</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/SVgZh5oLrxo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation (NeurIPS'24)</video:title>
+      <video:description>PiMForce combines 3D hand posture with electrical signals from forearm muscles to map pressure across the hand.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/SVgZh5oLrxo</video:player_loc>
+      <video:duration>145</video:duration>
+      <video:publication_date>2024-10-31T19:47:46-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/estatig</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9a45TTKcXPQ/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>EStatiG: Wearable Haptic Feedback with Electrostatic Brake for Object Perception (IMWUT/UbiComp'24)</video:title>
+      <video:description>Electrostatic brakes in the EStatiG glove resist finger bending at several points along each finger to convey the shape of a virtual object.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/9a45TTKcXPQ</video:player_loc>
+      <video:duration>191</video:duration>
+      <video:publication_date>2024-09-10T19:54:25-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/thermicvib</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lbaMmwTX21k/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>ThermicVib: Enabling Dynamic Thermal Sensation with Multimodal Haptic Glove (ISMAR'24)</video:title>
+      <video:description>The ThermicVib glove combines heat and vibration to recreate changes in warmth as you reach toward a virtual fire or stroke a cat in VR.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/lbaMmwTX21k</video:player_loc>
+      <video:duration>229</video:duration>
+      <video:publication_date>2025-08-06T19:21:17-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/chi-2024-interactivity</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MyzxK1G3914/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Adaptive and Immersive XR Interactions: Demo of KAIST HCI Tech Lab (CHI'24 Interactivity)</video:title>
+      <video:description>In this KAIST HCI Tech Lab demo at CHI 2024, sensors pick up wrist and finger movements while wearable devices convey warmth or a performer’s motion.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/MyzxK1G3914</video:player_loc>
+      <video:duration>224</video:duration>
+      <video:publication_date>2024-05-10T21:24:31-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/hapticpilot</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PJk7SUa8ZpI/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>HapticPilot: Authoring In-situ Hand Posture-Adaptive Vibrotactile Feedback for VR (IMWUT/UbiComp'24)</video:title>
+      <video:description>HapticPilot lets designers draw vibration patterns on a virtual hand. The system adjusts the feedback as the hand opens or closes.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/PJk7SUa8ZpI</video:player_loc>
+      <video:duration>174</video:duration>
+      <video:publication_date>2024-01-14T15:29:29-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/hapmotion</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Uhx1PxLvpBk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>HapMotion: Motion-to-tactile Framework with Wearable Haptic Devices for VR Performance (Springer VR)</video:title>
+      <video:description>HapMotion translates a performer’s movements into patterns of vibration that viewers feel across their upper body through a haptic vest.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Uhx1PxLvpBk</video:player_loc>
+      <video:duration>313</video:duration>
+      <video:publication_date>2024-01-09T15:49:16-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/vibaware</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Vx56khXf3Fw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>VibAware: Context-Aware Tap and Swipe Gestures Using Bio-Acoustic Sensing (SUI'23)</video:title>
+      <video:description>VibAware senses vibrations traveling through the hand to identify finger gestures and tell whether you’re touching a surface or holding an object.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Vx56khXf3Fw</video:player_loc>
+      <video:duration>173</video:duration>
+      <video:publication_date>2023-10-16T15:09:10-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/wrimoucon</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oEJSX0XPoFY/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>WriMouCon: Wrist-mounted Haptic Controller for Rendering Physical Properties in VR (WHC'23)</video:title>
+      <video:description>WriMouCon uses a small mechanical arm mounted on the wrist to press against the palm as the user interacts with an object in VR.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/oEJSX0XPoFY</video:player_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2023-07-11T05:45:38-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/mo2hap</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/7sljhAloGfs/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Rendering performer's Motion Flow to Upper-body Vibrotactile Haptic Feedback (VR'23 Poster)</video:title>
+      <video:description>Mo2Hap tracks key points on a virtual performer’s body and turns their movements into vibrations across the viewer’s chest, shoulders and back.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/7sljhAloGfs</video:player_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2023-03-06T17:55:35-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/multi-joint-force-feedback</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/KKP6Gzd3pS0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>A Lightweight Wearable Multi-joint Force Feedback for High Definition Grasping (VR'23 Poster)</video:title>
+      <video:description>This lightweight glove uses thin electrostatic clutches to resist finger movement at multiple joints as you close your hand around a virtual object.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/KKP6Gzd3pS0</video:player_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2023-03-05T22:03:49-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://hcitech.org/videos/sense-of-embodiment</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/8w36bNqgQI4/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Sense of Embodiment Inducement (SIGGRAPH'22 Emerging Technologies)</video:title>
+      <video:description>A preliminary study compared motion tracking with button controls for virtual walking and wheelchair movement among people with limited lower-body mobility and sensation.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/8w36bNqgQI4</video:player_loc>
+      <video:duration>231</video:duration>
+      <video:publication_date>2023-04-05T23:57:36-07:00</video:publication_date>
+    </video:video>
+  </url>
+</urlset>

@@ -72,6 +72,7 @@ const NavBar = () => {
     const currentPath = normalize(router.asPath ? router.asPath.split('?')[0].split('#')[0] : router.pathname);
 
     const isActive = (itemPath) =>
+        (itemPath === '/research-highlights' && currentPath.startsWith('/videos/')) ||
         currentPath === itemPath || currentPath.startsWith(itemPath + '/');
 
     return (

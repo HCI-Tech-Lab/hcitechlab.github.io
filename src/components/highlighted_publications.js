@@ -1,6 +1,8 @@
 // Shared "Selected Publication" carousel + "Recent Publication" grid.
 // Used on the homepage and on Research > Highlights.
 import PublicationDoi from "@/components/publication_doi";
+import { FeaturedVideoLink } from "@/components/research_video";
+import { videoForPaper } from "@/data/video_catalog.mjs";
 import Link from 'next/link';
 import { useState, useRef, useEffect } from 'react';
 import { research_temp } from '@/data/research_data';
@@ -378,6 +380,7 @@ const SelectedCarousel = ({ items }) => {
         </div>
       </div>
 
+      <FeaturedVideoLink video={videoForPaper(activeItem)} />
       {/* 3. Playlist: every highlight video visible at once */}
       <div className="hl-playlist-head d-flex flex-wrap align-items-center justify-content-between gap-2">
         <span className="project-label">All highlight videos · {items.length}</span>
@@ -458,7 +461,10 @@ const carouselItems = allResearch
           <div className="mb-4">
             <span className="section-eyebrow">Selected work</span>
             <h2 className="section-title">Research</h2>
-            <p className="section-sub">Highlighted &amp; Recent Publications from HCI Tech Lab</p>
+            <div className="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+              <p className="section-sub mb-0">Highlighted &amp; Recent Publications from HCI Tech Lab</p>
+              <Link href="/research-highlights#videos" className="section-link">All research videos →</Link>
+            </div>
           </div>
         )}
 
