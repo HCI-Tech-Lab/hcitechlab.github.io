@@ -4,6 +4,8 @@ import { internshipCalls } from "@/data/internship_data";
 // GitHub Pages serves the exported .html files directly. Keep these old
 // addresses working for bookmarks and links in previous course materials.
 const redirects = {
+  "course": "/courses",
+  "News/CHI2025": "/publications#chi-2025",
   "course/GCT623_Spring2024": "/gct623/gct%20&%20mv%20623%20spring%202024",
   "course/CTP445_Spring2024": "/ctp445/ctp445%20spring%202024",
   "course/CTP445_Spring2022": "/ctp445/ctp445%20spring%202022",

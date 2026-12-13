@@ -38,11 +38,11 @@ function PublicationVenue({ publication }) {
     );
 }
 
-export default function Publications() {
+export default function Publications({ initialCategory = "Conference / Journal (peer-reviewed)" }) {
     const yearRefs = useRef({});
     
     // State for filtering and searching
-    const [selectedCategory, setSelectedCategory] = useState("Conference / Journal (peer-reviewed)");
+    const [selectedCategory, setSelectedCategory] = useState(initialCategory);
     const [searchQuery, setSearchQuery] = useState("");
 
     const scrollToYear = (year) => {
@@ -124,19 +124,19 @@ export default function Publications() {
                         <div className="col-6 col-md">
                             <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#f3e8fd' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#9334e6' }}>{stats.confJournal}</h2>
-                                <span className="text-muted small">Conference & Journal</span>
+                                <span className="text-muted small"><Link href="/publications" className="stretched-link text-reset">Conference &amp; Journal</Link></span>
                             </div>
                         </div>
                         <div className="col-6 col-md-3">
                             <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#e6f4ea' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#137333' }}>{stats.posterDemo}</h2>
-                                <span className="text-muted small">Poster & Demo & Workshop</span>
+                                <span className="text-muted small"><Link href="/posters" className="stretched-link text-reset">Poster &amp; Demo &amp; Workshop</Link></span>
                             </div>
                         </div>
                         <div className="col-6 col-md-2">
                             <div className="card border-0 text-center py-4 h-100 stat-card" style={{ backgroundColor: '#fef7e0' }}>
                                 <h2 className="fw-bold mb-1" style={{ color: '#b06000' }}>{stats.preprint}</h2>
-                                <span className="text-muted small">Preprint</span>
+                                <span className="text-muted small"><Link href="/preprints" className="stretched-link text-reset">Preprints</Link></span>
                             </div>
                         </div>
                         <div className="col-6 col-md">
@@ -202,14 +202,14 @@ export default function Publications() {
                             </div>
                             
                             {filteredData[year].map((item) => (
-                                <div key={`${year}-${item.title}-${item.authors}-${item.conference}-${item.doi}`} className="row research_item align-items-center mb-3 pub-item">
+                                <div id={item.doi === "https://doi.org/10.1145/3706598.3713442" ? "chi-2025" : undefined} key={`${year}-${item.title}-${item.authors}-${item.conference}-${item.doi}`} className="row research_item align-items-center mb-3 pub-item">
                                     <div className="col-md-4 mb-3 mb-md-0">
                                         <div className="pub-media">
                                             {item.poster && <div className="pub-media-bg" style={{ backgroundImage: `url(${item.poster})` }} />}
                                             {item.demo ? (
                                                 <video key={item.demo} src={item.demo} poster={item.poster} autoPlay loop muted playsInline />
                                             ) : (
-                                                <img src={item.poster} alt="" />
+                                                <img src={item.poster} alt="" loading="lazy" />
                                             )}
                                         </div>
                                     </div>
@@ -232,7 +232,7 @@ export default function Publications() {
                                             <b>AWARD:&nbsp;</b> {item.award}</h6>}
                                             
                                         <div className="d-flex flex-wrap gap-2 mt-2" style={{ fontSize: '0.8rem' }}>
-                                            {item.website && <Link className="publication-link" href={item.website} target="_blank">Project Website</Link>}
+                                            {item.website && <Link className="publication-link" href={item.website} target="_blank" rel="noopener" aria-label={item.title + " project website"}>Project Website</Link>}
                                             <PublicationDoi publication={item} />
                                             {item.video && <Link className="publication-link" href={item.video} target="_blank">VIDEO</Link>}
                                             {item.pdf && <Link className="publication-link" href={item.pdf} target="_blank">PDF</Link>}

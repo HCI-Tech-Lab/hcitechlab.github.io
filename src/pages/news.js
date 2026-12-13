@@ -1,3 +1,4 @@
+import Head from "next/head";
 import { useState, useEffect, useRef } from 'react';
 import SectionContainer from '@/components/section_container';
 import { news } from '../data/news_data';
@@ -12,6 +13,22 @@ const getCategoryColor = (category) => {
     if (lower.includes('award')) return '#c4c732ff'; 
     return '#1260de';
 };
+
+function newsId(item) {
+    return "news-" + (item.date + "-" + item.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/, "");
+}
+
+function newsArticle(item) {
+    const published = new Date(item.date + " 00:00:00 UTC");
+    return {
+        "@type": "NewsArticle",
+        "@id": "https://hcitech.org/news#" + newsId(item),
+        headline: item.title,
+        ...(Number.isFinite(published.valueOf()) && { datePublished: published.toISOString().slice(0, 10) }),
+        ...(item.images?.length && { image: item.images.slice(0, 2).map(path => new URL(path, "https://hcitech.org/").href) }),
+        author: { "@type": "ResearchOrganization", "@id": "https://hcitech.org/#lab", name: "HCI Tech Lab", url: "https://hcitech.org/" }
+    };
+}
 
 export default function News() {
     const [selectedNews, setSelectedNews] = useState(null);
@@ -66,6 +83,11 @@ export default function News() {
 
     return (
         <SectionContainer>
+            <Head>
+                <script type="application/ld+json" key="news" dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({ "@context": "https://schema.org", "@graph": currentItems.map(newsArticle) }).replace(/</g, "\\u003c")
+                }} />
+            </Head>
             <div style={{ width: '50px', height: '5px', backgroundColor: '#1260de', marginBottom: '10px' }}></div>
             <h2 style={{ fontWeight: '800', marginBottom: '30px' }}>All News</h2>
 
@@ -73,7 +95,8 @@ export default function News() {
             <div className="news-grid">
                 {currentItems.map((item, index) => (
                     <div 
-                        className="news-grid-card" 
+                        className="news-grid-card"
+                        id={newsId(item)}
                         key={index}
                         onClick={(event) => {
                             if (event.target.closest('a')) return;
