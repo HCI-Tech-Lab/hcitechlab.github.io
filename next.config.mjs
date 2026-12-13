@@ -1,3 +1,5 @@
+import { writeSitemap } from "./scripts/sitemap.mjs";
+
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === 'production';
 const nextConfig = {
@@ -8,4 +10,7 @@ const nextConfig = {
   output: 'export'
 };
 
-export default nextConfig;
+export default async function config(phase) {
+  if (phase === "phase-production-build") await writeSitemap();
+  return nextConfig;
+}
