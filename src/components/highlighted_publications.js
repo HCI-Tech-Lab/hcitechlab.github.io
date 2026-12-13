@@ -379,8 +379,19 @@ const SelectedCarousel = ({ items }) => {
       </div>
 
       {/* 3. Playlist: every highlight video visible at once */}
-      <div className="hl-playlist-head">
+      <div className="hl-playlist-head d-flex flex-wrap align-items-center justify-content-between gap-2">
         <span className="project-label">All highlight videos · {items.length}</span>
+        {activeItem.video && (
+          <Link
+            className="section-link"
+            href={activeItem.video}
+            target="_blank"
+            rel="noopener"
+            aria-label={`Watch on YouTube – ${activeItem.title}`}
+          >
+            Watch on YouTube&nbsp;↗
+          </Link>
+        )}
       </div>
       <div className="hl-playlist" role="list">
         {items.map((item, idx) => (

@@ -101,8 +101,8 @@ const WelcomeCard = () => {
               </div>
             
             <div className="d-flex gap-2 mt-3">
-              <Link className="btn btn-primary" href="https://www.youtube.com/@HCI_Tech" target="_blank">
-                <b>HCI Tech Lab Youtube&nbsp;↗</b>
+              <Link className="btn btn-primary" href="https://www.youtube.com/@HCI_Tech" target="_blank" rel="noopener">
+                <b>Subscribe on YouTube&nbsp;↗</b>
               </Link>
             </div>
         </div>
