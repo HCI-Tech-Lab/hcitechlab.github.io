@@ -1,5 +1,5 @@
 import Head from "next/head";
-import { playerUrl, videoPath } from "@/data/video_catalog.mjs";
+import { channelUrl, playerUrl, videoPath } from "@/data/video_catalog.mjs";
 
 const base = "https://hcitech.org";
 const pages = {
@@ -23,7 +23,7 @@ const lab = {
   alternateName: "Human-centered Interactive Technologies Lab",
   url: base + "/", logo: base + "/favicon.png",
   parentOrganization: { "@type": "CollegeOrUniversity", name: "KAIST", url: "https://www.kaist.ac.kr/en/" },
-  sameAs: ["https://github.com/HCI-Tech-Lab", "https://www.youtube.com/@HCI_Tech"],
+  sameAs: ["https://github.com/HCI-Tech-Lab", channelUrl],
   member: { "@type": "Person", "@id": "https://sanghoy.com/#person", name: "Sang Ho Yoon", url: "https://sanghoy.com/" },
 };
 
@@ -66,6 +66,7 @@ export default function SiteHead({ router, data }) {
       ...(video ? [lab, {
         "@type": "VideoObject", "@id": videoId, name: video.title, url, description,
         thumbnailUrl: video.thumbnailUrl, uploadDate: video.uploadDate,
+        author: { "@type": "Organization", name: lab.name, url: channelUrl },
         duration: "PT" + video.seconds + "S", embedUrl: playerUrl(video),
         publisher: { "@id": lab["@id"] },
       }] : []),
