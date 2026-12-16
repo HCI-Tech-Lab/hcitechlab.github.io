@@ -3,6 +3,22 @@ import Link from 'next/link';
 export const news = [
     {
         icon: "",
+        title: "Our AsiaHaptics 2026 awards in the media",
+        date: "Dec 11 2026",
+        content: (
+            <>
+                Prof. Sang Ho Yoon received the inaugural AsiaHaptics Early Career Award.
+                Media coverage also highlighted our award-winning projects, <em>MagGrip</em> and <em>VibeThrough</em>.
+                <div className="mt-2">
+                    <Link href="https://news.kaist.ac.kr/news/html/news/?mode=V&mng_no=71150" target="_blank" rel="noopener noreferrer">KAIST News</Link>
+                    {" · "}
+                    <Link href="https://search.naver.com/search.naver?de=&docid=4210009339381&ds=&field=0&mynews=0&news_office_checked=&nso=so%3Ar%2Cp%3Aall%2Ca%3Aall&office_section_code=0&office_type=0&pd=0&photo=0&qdt=0&query=%EC%95%84%EC%8B%9C%EC%95%84%ED%96%85%ED%8B%B1%EC%8A%A4&related=1&sm=tab_tnw&sort=0&ssc=tab.news.all" target="_blank" rel="noopener noreferrer">Naver News</Link>
+                </div>
+            </>
+        ),
+    },
+    {
+        icon: "",
         title: "A paper conditionally accepted to SenSys 2027",
         date: "Dec 5 2026",
         content: (

@@ -171,7 +171,10 @@ const NewsCard = () => {
             <div 
                 className="news-grid-card" 
                 key={index}
-                onClick={() => setSelectedNews(newsItem)}
+                onClick={(event) => {
+                  if (event.target.closest('a')) return;
+                  setSelectedNews(newsItem);
+                }}
                 style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column' }}
             >
               <div className="d-flex gap-2 mb-2 align-items-center">
